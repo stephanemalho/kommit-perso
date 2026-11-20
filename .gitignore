@@ -1,0 +1,9 @@
+# Repos de l'équipe : ils ont leur propre remote, ils ne sont pas suivis ici
+kommit-backend/
+kommit-frontend/
+
+# Réglages Claude Code locaux à cette machine
+.claude/settings.local.json
+
+# macOS
+.DS_Store
