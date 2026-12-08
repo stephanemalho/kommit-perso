@@ -1,6 +1,6 @@
 # Écriture des skills et des agents
 
-Tout fichier de skill (`SKILL.md`) ou d'agent (`.claude/agents/*.md`) doit, **dès le début du fichier** — juste après le frontmatter — préciser, dans cet ordre :
+Tout fichier de skill (`SKILL.md`) ou d'agent (`.claude/agents/*.md`) doit, **dès le début du fichier** — juste après le frontmatter et du titre principale `# Titre De L'Action Suivit Du Mot Skill` — préciser, dans cet ordre :
 
 1. **## Entrée** — ce que le skill/agent prend.
 2. **## Sortie** — ce qu'il rend (le contrat).
@@ -39,9 +39,9 @@ Pour un skill, la partie qui dit _quand l'activer_ s'écrit toujours **« Use wh
 
 ## Frontmatter : pas de « : » (deux-points + espace) dans une valeur non quotée
 
-Dans le frontmatter YAML, une valeur non quotée (typiquement `description:`) ne doit **jamais** contenir la séquence « deux-points suivi d'une espace » (`: `). YAML la lit comme un séparateur clé/valeur et casse tout le frontmatter — le skill ne se charge plus.
+Dans le frontmatter YAML, une valeur non quotée (typiquement `description:`) ne doit **jamais** contenir la séquence « deux-points suivi d'une espace » (`:` + ` `). YAML la lit comme un séparateur clé/valeur et casse tout le frontmatter — le skill ne se charge plus.
 
 - ✗ `description: Prépare un zip à partager sur Podia : uniquement le commité.`
 - ✓ `description: Prépare un zip à partager sur Podia, uniquement le commité.`
 
-À la place : une virgule, un point, ou reformuler. Même piège pour les autres caractères YAML spéciaux en début de valeur (`- `, `? `, `#`, `&`, `*`, `[`, `{`) : au moindre doute, quoter toute la valeur entre guillemets.
+À la place : une virgule, un point, ou reformuler. Même piège pour les autres caractères YAML spéciaux en début de valeur (`-`, `?`, `#`, `&`, `*`, `[`, `{`) : au moindre doute, quoter toute la valeur entre guillemets.
